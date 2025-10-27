@@ -6,10 +6,10 @@ Hello there! Recipe Maker is a web application that uses Open AI's Chat GPT API 
 The user can also select options regarding the nutrition value, a side drink to go with the recipe and also how hard they want the recipe to be. After that, just hit the search button and the app will return you a Recipe based on the ingredients you provided.
 
 Home page:
-![Recipe Maker Home](images/image-1.png)
+![Recipe Maker Home](./images/image-1.png)
 
 Main page:
-![Recipe Maker Main Page](images/image.png)
+![Recipe Maker Main Page](./images/image.png)
 
 ### 1. How to run the project
 
